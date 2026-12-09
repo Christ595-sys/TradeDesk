@@ -1,6 +1,8 @@
 # TradeDesk
 
-Full-stack trading journal built with Next.js, PostgreSQL and Prisma.
+Trading journal built with Next.js, PostgreSQL and Prisma.
+
+[![Visit TradeDesk](https://img.shields.io/badge/Visit_TradeDesk-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://trade-desk-smoky.vercel.app/)
 
 ## Features
 
@@ -10,7 +12,6 @@ Full-stack trading journal built with Next.js, PostgreSQL and Prisma.
 - Equity curve
 - Before/After trade screenshots
 - Secure private image storage
-- Mobile screenshot zoom
 - Admin dashboard
 - User management
 - Read-only admin trade inspection
